@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>assembly_urdf</name>
+  <version>1.0.0</version>
+  <description>
+    URDF description package for assembly_urdf robot.
+    Contains URDF/xacro, meshes, config and launch files.
+  </description>
+
+  <maintainer email="your_email@example.com">Your Name</maintainer>
+  <license>BSD</license>
+
+  <!-- Build system -->
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Runtime dependencies -->
+  <exec_depend>urdf</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>robot_state_publisher</exec_depend>
+  <exec_depend>joint_state_publisher_gui</exec_depend>
+  <exec_depend>rviz2</exec_depend>
+
+  <depend>gazebo_ros</depend>
+  
+  <!-- Optional: only if you use Gazebo -->
+  <!-- <exec_depend>gazebo_ros</exec_depend> -->
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

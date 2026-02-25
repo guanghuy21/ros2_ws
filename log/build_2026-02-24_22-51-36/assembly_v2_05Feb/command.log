@@ -1,0 +1,2 @@
+Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb
+Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb' returned '1': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb

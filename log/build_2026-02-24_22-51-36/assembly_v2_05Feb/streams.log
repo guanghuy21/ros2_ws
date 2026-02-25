@@ -1,0 +1,29 @@
+[0.013s] Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb
+[0.017s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.017s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.017s]   CMake.
+[0.017s] 
+[0.017s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.017s]   CMake that the project does not need compatibility with older versions.
+[0.017s] 
+[0.017s] [0m
+[1.477s] [31mCMake Error at CMakeLists.txt:5 (find_package):
+[1.477s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[1.477s]   asked CMake to find a package configuration file provided by "catkin", but
+[1.477s]   CMake did not find one.
+[1.477s] 
+[1.477s]   Could not find a package configuration file provided by "catkin" with any
+[1.478s]   of the following names:
+[1.478s] 
+[1.478s]     catkinConfig.cmake
+[1.478s]     catkin-config.cmake
+[1.478s] 
+[1.478s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[1.478s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[1.478s]   provides a separate development package or SDK, be sure it has been
+[1.478s]   installed.
+[1.478s] 
+[1.479s] [0m
+[1.480s] -- Configuring incomplete, errors occurred!
+[1.481s] See also "/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb/CMakeFiles/CMakeOutput.log".
+[1.481s] Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb' returned '1': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb

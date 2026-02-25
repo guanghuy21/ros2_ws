@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="assembly_v2_05Feb">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.064079 -0.014005 -0.00019923"
+        rpy="0 0 0" />
+      <mass
+        value="7.2554" />
+      <inertia
+        ixx="0.11063"
+        ixy="0.00023045"
+        ixz="-0.00062767"
+        iyy="0.13041"
+        iyz="-1.7153E-05"
+        izz="0.23411" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.69804 0.69804 0.69804 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link1">
+    <inertial>
+      <origin
+        xyz="0.280018769280126 9.7416816397522E-06 -0.0232194774875129"
+        rpy="0 0 0" />
+      <mass
+        value="4.59580390141106" />
+      <inertia
+        ixx="0.0100114875460583"
+        ixy="-5.245604263499E-06"
+        ixz="-0.000683270294887683"
+        iyy="0.118629888677014"
+        iyz="-4.59389805301192E-07"
+        izz="0.124687073341551" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/link1.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/link1.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint1"
+    type="continuous">
+    <origin
+      xyz="0 0 0.1478"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link1" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.356"
+      upper="2.356"
+      effort="10"
+      velocity="1.57" />
+  </joint>
+  <link
+    name="Link2">
+    <inertial>
+      <origin
+        xyz="0.11632923935584 2.6799632394825E-05 0.0523877629017069"
+        rpy="0 0 0" />
+      <mass
+        value="1.37555867136073" />
+      <inertia
+        ixx="0.00139948494512676"
+        ixy="2.25218501986926E-07"
+        ixz="1.16483801190371E-06"
+        iyy="0.00321151067093875"
+        iyz="-9.7880142949458E-07"
+        izz="0.00440802194927789" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/Link2.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/Link2.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint2"
+    type="continuous">
+    <origin
+      xyz="0.69 0 0.0004"
+      rpy="0 0 0" />
+    <parent
+      link="link1" />
+    <child
+      link="Link2" />
+    <axis
+      xyz="0 0 1" />
+    <limit
+      lower="-2.356"
+      upper="-2.356"
+      effort="7"
+      velocity="1.57" />
+  </joint>
+  <link
+    name="Link3">
+    <inertial>
+      <origin
+        xyz="0.10391367096956 4.44089209850063E-15 0.11407849290862"
+        rpy="0 0 0" />
+      <mass
+        value="6.30192633146231" />
+      <inertia
+        ixx="0.0126956725496174"
+        ixy="-2.36681228694275E-17"
+        ixz="2.15886455689447E-06"
+        iyy="0.0404124376145619"
+        iyz="1.45774996155662E-18"
+        izz="0.0407611291832574" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/Link3.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.698039215686274 0.698039215686274 0.698039215686274 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://assembly_v2_05Feb/meshes/Link3.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint3"
+    type="fixed">
+    <origin
+      xyz="0.3575 0 0.057"
+      rpy="0 0 0" />
+    <parent
+      link="Link2" />
+    <child
+      link="Link3" />
+    <axis
+      xyz="0 0 0" />
+    <limit
+      lower="-2.356"
+      upper="2.356"
+      effort="5"
+      velocity="1.57" />
+  </joint>
+</robot>

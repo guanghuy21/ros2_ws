@@ -1,0 +1,41 @@
+[0.010s] Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb
+[0.015s] [0mCMake Deprecation Warning at CMakeLists.txt:1 (cmake_minimum_required):
+[0.015s]   Compatibility with CMake < 2.8.12 will be removed from a future version of
+[0.015s]   CMake.
+[0.015s] 
+[0.015s]   Update the VERSION argument <min> value or use a ...<max> suffix to tell
+[0.015s]   CMake that the project does not need compatibility with older versions.
+[0.015s] 
+[0.015s] [0m
+[0.139s] -- The C compiler identification is GNU 11.4.0
+[0.558s] -- The CXX compiler identification is GNU 11.4.0
+[0.847s] -- Detecting C compiler ABI info
+[0.973s] -- Detecting C compiler ABI info - done
+[0.978s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.978s] -- Detecting C compile features
+[0.978s] -- Detecting C compile features - done
+[0.981s] -- Detecting CXX compiler ABI info
+[1.096s] -- Detecting CXX compiler ABI info - done
+[1.104s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[1.104s] -- Detecting CXX compile features
+[1.104s] -- Detecting CXX compile features - done
+[2.604s] [31mCMake Error at CMakeLists.txt:5 (find_package):
+[2.604s]   By not providing "Findcatkin.cmake" in CMAKE_MODULE_PATH this project has
+[2.605s]   asked CMake to find a package configuration file provided by "catkin", but
+[2.605s]   CMake did not find one.
+[2.605s] 
+[2.605s]   Could not find a package configuration file provided by "catkin" with any
+[2.605s]   of the following names:
+[2.605s] 
+[2.605s]     catkinConfig.cmake
+[2.605s]     catkin-config.cmake
+[2.605s] 
+[2.605s]   Add the installation prefix of "catkin" to CMAKE_PREFIX_PATH or set
+[2.605s]   "catkin_DIR" to a directory containing one of the above files.  If "catkin"
+[2.605s]   provides a separate development package or SDK, be sure it has been
+[2.605s]   installed.
+[2.605s] 
+[2.605s] [0m
+[2.605s] -- Configuring incomplete, errors occurred!
+[2.606s] See also "/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb/CMakeFiles/CMakeOutput.log".
+[2.607s] Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_v2_05Feb' returned '1': /usr/bin/cmake /home/huy_nguyen/ros2_ws/src/assembly_v2_05Feb -DCATKIN_INSTALL_INTO_PREFIX_ROOT=0 -DCATKIN_SYMLINK_INSTALL=ON -DCMAKE_INSTALL_PREFIX=/home/huy_nguyen/ros2_ws/install/assembly_v2_05Feb

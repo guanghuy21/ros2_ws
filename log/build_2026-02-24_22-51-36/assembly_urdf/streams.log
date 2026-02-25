@@ -1,0 +1,35 @@
+[0.013s] Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huy_nguyen/ros2_ws/build/assembly_urdf -- -j20 -l20
+[0.039s] Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huy_nguyen/ros2_ws/build/assembly_urdf -- -j20 -l20
+[0.048s] Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huy_nguyen/ros2_ws/build/assembly_urdf
+[0.052s] -- Install configuration: ""
+[0.052s] -- Execute custom install script
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/config/gazebo_config.yaml
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/config/joint_names_assembly_urdf.yaml
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/launch/display.launch
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/launch/display.launch.py
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/launch/gazebo.launch
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/launch/ros_gz_sim.launch.py
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/meshes/Link_1.STL
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/meshes/Link_2.STL
+[0.053s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/meshes/Link_3.STL
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/meshes/Link_4.STL
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/meshes/base_link.STL
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/urdf/assembly_urdf.csv
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/urdf/assembly_urdf.urdf
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/ament_index/resource_index/package_run_dependencies/assembly_urdf
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/ament_index/resource_index/parent_prefix_path/assembly_urdf
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/environment/ament_prefix_path.sh
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/environment/ament_prefix_path.dsv
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/environment/path.sh
+[0.054s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/environment/path.dsv
+[0.055s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/local_setup.bash
+[0.055s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/local_setup.sh
+[0.055s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/local_setup.zsh
+[0.055s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/local_setup.dsv
+[0.055s] -- Symlinking: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/package.dsv
+[0.060s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/ament_index/resource_index/packages/assembly_urdf
+[0.060s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/cmake/ament_cmake_export_dependencies-extras.cmake
+[0.060s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/cmake/assembly_urdfConfig.cmake
+[0.060s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/cmake/assembly_urdfConfig-version.cmake
+[0.060s] -- Up-to-date symlink: /home/huy_nguyen/ros2_ws/install/assembly_urdf/share/assembly_urdf/package.xml
+[0.061s] Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huy_nguyen/ros2_ws/build/assembly_urdf

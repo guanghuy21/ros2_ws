@@ -1,0 +1,4 @@
+Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huy_nguyen/ros2_ws/build/assembly_urdf -- -j20 -l20
+Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/huy_nguyen/ros2_ws/build/assembly_urdf -- -j20 -l20
+Invoking command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huy_nguyen/ros2_ws/build/assembly_urdf
+Invoked command in '/home/huy_nguyen/ros2_ws/build/assembly_urdf' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/huy_nguyen/ros2_ws/build/assembly_urdf
